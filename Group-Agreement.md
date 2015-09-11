@@ -2,7 +2,9 @@ Brittany Peever
 e-mail:brittany.peever@my.jcu.edu.au
 GitHub: brittanyp
 
-Andy
+Andy Soran Mulaee
+e-mail: soran.mulaee@my.jcu.edu.au
+Github: SoranM
 
 Away from 1st prac: Elliot Blair
 
